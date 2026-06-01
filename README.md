@@ -147,7 +147,17 @@ Additional techniques:
 
 ## Installation
 
-bash git clone https://github.com/Murali-Manohara/TATA_GenAI_Powered_Data_Analytics_Job_Simulation.git cd tata_genai_data_analytics  python -m venv venv  source venv/bin/activate      # macOS/Linux # or venv\Scripts\activate         # Windows  pip install -r requirements.txt 
+bash git clone https://github.com/Murali-Manohara/TATA_GenAI_Powered_Data_Analytics_Job_Simulation.git
+
+cd tata_genai_data_analytics  
+
+python -m venv venv  
+
+source venv/bin/activate
+
+macOS/Linux or venv\Scripts\activate          
+
+Windows  pip install -r requirements.txt 
 
 ---
 
