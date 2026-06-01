@@ -179,7 +179,7 @@ Key outcomes include:
 
 Completed through the Tata iQ GenAI Powered Data Analytics Virtual Experience Program hosted on Forage.
 
-Certificate available upon request.
+Certificate Link: https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_xXpMGRwjnJGPetJgc_1780335908997_completion_certificate.pdf
 
 ---
 
